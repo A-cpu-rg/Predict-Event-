@@ -1,4 +1,4 @@
-# NexEvent: Real-Time AI-Powered Incident Intelligence Platform
+# Predict-Event: Real-Time AI-Powered Incident Intelligence Platform
 
 [![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
